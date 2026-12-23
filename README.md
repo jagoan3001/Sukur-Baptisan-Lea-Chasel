@@ -1,1 +1,0 @@
-# Sukur-Baptisan-Lea-Chasel
